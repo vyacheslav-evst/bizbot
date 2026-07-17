@@ -241,9 +241,6 @@ pytest tests/test_retriever.py -v
 - [x] Persistent conversation storage (SQLite)
 - [x] Docker + docker-compose
 - [x] 32 unit-теста
-- [ ] Ежедневный автоматический отчёт админу (APScheduler)
-- [ ] Миграция на RedisStorage для FSM
-- [ ] Semantic search для коррекций (embedding-based вместо keyword)
 
 ---
 
