@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.vs/
+.git/
+*.db
+logs/
+data/faiss_index/
+data/uploads/
+*.bat
+*.xml

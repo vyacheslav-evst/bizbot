@@ -1,0 +1,12 @@
+services:
+  bot:
+    build: .
+    container_name: bizbot
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./business.cfg:/app/business.cfg:ro
+    # .env монтируется автоматически если лежит в той же директории

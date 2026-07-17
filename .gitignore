@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.env
+.vs/
+*.db
+logs/*.log
+data/faiss_index/
+data/uploads/
+*.bat
+*.xml
+.pytest_cache/

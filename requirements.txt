@@ -1,0 +1,32 @@
+# ── Telegram Bot Framework ──────────────────────────────────────────────────
+aiogram==3.7.0
+
+# ── LangChain core + integrations ───────────────────────────────────────────
+langchain==0.3.25
+langchain-openai==0.3.18
+langchain-community==0.3.25
+
+# ── Vector store ────────────────────────────────────────────────────────────
+faiss-cpu>=1.12.0
+
+# ── Document loaders ────────────────────────────────────────────────────────
+pypdf==4.3.1
+python-docx==1.1.2
+docx2txt==0.8
+
+# ── OpenAI ──────────────────────────────────────────────────────────────────
+openai>=1.42.0
+
+# ── Google Sheets ────────────────────────────────────────────────────────────
+gspread==6.1.2
+google-auth==2.34.0
+google-auth-oauthlib==1.2.1
+
+# ── Config / Env ─────────────────────────────────────────────────────────────
+pydantic-settings==2.4.0
+python-dotenv==1.0.1
+
+# ── Utils ────────────────────────────────────────────────────────────────────
+aiofiles~=23.2.1
+apscheduler==3.10.4       # cron-based daily reindex
+structlog==24.4.0          # structured logging
